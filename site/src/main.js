@@ -14,24 +14,6 @@ const mobileQuery = matchMedia('(max-width: 820px)');
 
 /* ---------- Page chrome ---------- */
 
-function setupStoreLinks() {
-  const url = document.querySelector('meta[name="keepactive:store-url"]')?.content.trim();
-  for (const el of document.querySelectorAll('[data-store]')) {
-    if (url) {
-      el.href = url;
-      el.rel = 'noopener';
-    } else {
-      el.removeAttribute('href');
-      el.setAttribute('aria-disabled', 'true');
-      el.title = 'Coming soon to the Chrome Web Store';
-      const soon = document.createElement('span');
-      soon.className = 'soon';
-      soon.textContent = 'Soon';
-      el.append(soon);
-    }
-  }
-}
-
 function setupNav() {
   const nav = document.querySelector('.nav');
   const update = () => nav.classList.toggle('is-scrolled', scrollY > 24);
@@ -403,7 +385,6 @@ function setupStage() {
 }
 
 const shots = document.querySelector('.shots');
-setupStoreLinks();
 setupNav();
 setupReveal();
 setupTilt();

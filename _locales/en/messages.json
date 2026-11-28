@@ -4,7 +4,7 @@
     "description": "Store and toolbar name. Keep the KeepActive brand."
   },
   "extDescription": {
-    "message": "Keep your screen awake and send gentle activity to Microsoft Teams on the web. Work schedules, Smart Pause, no tracking.",
+    "message": "Keep your screen awake for presentations and downloads. Schedule keep-awake and optional Teams web activity. No account needed.",
     "description": "Store summary, max 132 characters."
   },
   "cmdToggle": {

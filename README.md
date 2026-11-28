@@ -3,6 +3,8 @@
 A local-only Manifest V3 Chrome extension that keeps your display awake and
 sends small periodic activity events to Microsoft Teams on the web.
 
+[Install KeepActive from the Chrome Web Store](https://chromewebstore.google.com/detail/keepactive-keep-active-on/akcdhlnelghhjpcmnabolcdggbebnlka?utm_source=github&utm_medium=referral&utm_campaign=readme)
+
 KeepActive ships in two variants:
 
 | Variant | Purpose | Native helper |
@@ -47,7 +49,7 @@ KeepActive ships in two variants:
 
 ## Install (store build)
 
-Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/keepactive-keep-screen-aw/akcdhlnelghhjpcmnabolcdggbebnlka). To load it unpacked instead:
+Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/keepactive-keep-active-on/akcdhlnelghhjpcmnabolcdggbebnlka). To load it unpacked instead:
 
 1. Open `chrome://extensions`.
 2. Enable **Developer mode**.

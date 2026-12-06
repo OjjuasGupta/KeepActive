@@ -1,0 +1,57 @@
+# KeepActive: Keep Active on Teams & Keep Screen Awake
+
+Source: https://ojjuasgupta.github.io/KeepActive/
+Install: https://chromewebstore.google.com/detail/keepactive-keep-active-on/akcdhlnelghhjpcmnabolcdggbebnlka
+Last updated: 2026-12-07
+
+## What it is
+
+KeepActive is a free Chrome extension (Manifest V3) that keeps your display awake while Chrome is running, and, optionally, sends small activity events to Microsoft Teams on the web so the tab doesn't go idle during passive work such as presentations, dashboards, renders and downloads. It is local-only: no account, analytics, ads, remote code or third-party requests. It requires Chrome 116 or newer. It is not affiliated with Microsoft, and it is unrelated to the KeepActive (Kickidler) employee-monitoring software.
+
+## How it works
+
+- Display keep-awake: asks Chrome to keep the screen on using the power API at the display level, while KeepActive is on.
+- Teams Web activity: in top-level Teams tabs (teams.microsoft.com and teams.cloud.microsoft) it sends a small pointer move, a Shift tap or a focus ping at random intervals, every 60 to 150 seconds by default. It can also click the empty page background, which can be turned off. It never clicks buttons, links or inputs, never types text and never reads messages.
+- Work shifts: choose workdays and hours, including overnight shifts. Outside them it rests.
+- Smart Pause: real keyboard, mouse, wheel or touch input pauses activity at once, and it resumes only after the idle delay you pick.
+- Controls: toolbar popup, Alt+Shift+S shortcut, session safety limit, and local diagnostics.
+
+## Permissions
+
+- power: keep the display awake.
+- idle: notice you're back so Smart Pause can step aside.
+- alarms: wake up for shift changes.
+- storage: remember settings on the device.
+- Site access limited to teams.microsoft.com and teams.cloud.microsoft.
+
+## Limits
+
+- Works with Teams on the web in Chrome, not the Teams desktop app.
+- Cannot guarantee a Teams status; Microsoft controls presence and can change how it works.
+- Does not bypass screen-lock policy, Intune, Group Policy, MDM or EDR.
+- Whether automated activity is acceptable depends on your organization's acceptable-use policy and Microsoft's terms.
+
+## Questions and answers
+
+Q: How do I keep Microsoft Teams from going Away?
+A: Microsoft says Teams sets your status to Away after about 5 minutes of inactivity, and you can't change that timeout. For Teams on the web in Chrome, KeepActive keeps the display awake and sends small, scheduled activity events to your open Teams tab. It can't guarantee a status.
+
+Q: Is KeepActive a mouse jiggler?
+A: It's a free software alternative. It never moves your real cursor. It keeps the display awake and sends small activity events only inside Teams web tabs.
+
+Q: Why is my screen still going to sleep?
+A: Check that Chrome is still running, the main switch is on, and Display keep-awake is enabled. If a schedule is enabled, check that you're within its hours, and check whether Smart Pause is pausing KeepActive. Device lock and lid-close policies can still apply.
+
+Q: Does it work with the Teams desktop app?
+A: No. It works with Teams on the web, in a Chrome tab you keep open.
+
+Q: Is it free, and does it collect data?
+A: It is free. It has no account, analytics, ads or remote code, and settings stay in your Chrome profile.
+
+## Guides
+
+- How to keep Microsoft Teams active in Chrome: https://ojjuasgupta.github.io/KeepActive/keep-teams-active/
+- How to keep your screen awake in Chrome: https://ojjuasgupta.github.io/KeepActive/keep-screen-awake-chrome/
+- A mouse jiggler alternative for Chrome and Teams: https://ojjuasgupta.github.io/KeepActive/mouse-jiggler-alternative/
+- Privacy policy: https://ojjuasgupta.github.io/KeepActive/privacy.html
+- Support and source: https://github.com/OjjuasGupta/KeepActive

@@ -163,7 +163,7 @@ function setupStage() {
     root.classList.add('no-webgl');
     return null;
   }
-  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, mobileQuery.matches ? 1.5 : 2));
   renderer.toneMapping = NeutralToneMapping;
   renderer.toneMappingExposure = 1.05;
   renderer.outputColorSpace = SRGBColorSpace;
@@ -300,9 +300,16 @@ function setupStage() {
   let time = 0, intro = 0, nextPulse = 0.6, last = performance.now();
   const tmp = new Color();
 
+  let lastRender = 0;
   function frame() {
     // rAF timestamps can lag performance.now(); clamp so dt is never negative.
     const now = performance.now();
+    // Idle in background tabs, and render at 30 fps on small screens to spare the main thread.
+    if (document.hidden || (mobileQuery.matches && now - lastRender < 33)) {
+      requestAnimationFrame(frame);
+      return;
+    }
+    lastRender = now;
     const dt = MathUtils.clamp((now - last) / 1000, 0, 0.05);
     last = now;
     const still = reduceMotion.matches;
@@ -388,4 +395,10 @@ const shots = document.querySelector('.shots');
 setupNav();
 setupReveal();
 setupTilt();
-setupStage();
+// The WebGL hero is decorative: let text and layout paint first, then start it when idle.
+const startStage = () => {
+  if ('requestIdleCallback' in window) requestIdleCallback(setupStage, { timeout: 1500 });
+  else setTimeout(setupStage, 200);
+};
+if (document.readyState === 'complete') startStage();
+else addEventListener('load', startStage, { once: true });

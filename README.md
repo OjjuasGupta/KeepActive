@@ -5,6 +5,11 @@ sends small periodic activity events to Microsoft Teams on the web.
 
 [Install KeepActive from the Chrome Web Store](https://chromewebstore.google.com/detail/keepactive-keep-active-on/akcdhlnelghhjpcmnabolcdggbebnlka?utm_source=github&utm_medium=referral&utm_campaign=readme)
 
+**Website and guides:** [ojjuasgupta.github.io/KeepActive](https://ojjuasgupta.github.io/KeepActive/) ·
+[Keep Microsoft Teams active in Chrome](https://ojjuasgupta.github.io/KeepActive/keep-teams-active/) ·
+[Keep your screen awake in Chrome](https://ojjuasgupta.github.io/KeepActive/keep-screen-awake-chrome/) ·
+[A mouse jiggler alternative](https://ojjuasgupta.github.io/KeepActive/mouse-jiggler-alternative/)
+
 KeepActive ships in two variants:
 
 | Variant | Purpose | Native helper |

@@ -1,19 +1,30 @@
-# KeepActive: Keep Screen Awake & Stay Active
+# KeepActive: Keep Active on Teams & Keep Screen Awake
 
 > Free Chrome extension that keeps your screen awake while Chrome is running and sends small, human-paced activity events to Microsoft Teams on the web, on a schedule you choose. Local-only: no accounts, analytics or tracking.
 
-- Install: https://chromewebstore.google.com/detail/keepactive-keep-screen-aw/akcdhlnelghhjpcmnabolcdggbebnlka
+- Install: https://chromewebstore.google.com/detail/keepactive-keep-active-on/akcdhlnelghhjpcmnabolcdggbebnlka
 - Homepage: https://ojjuasgupta.github.io/KeepActive/
 - Privacy policy: https://ojjuasgupta.github.io/KeepActive/privacy.html
-- Support: https://github.com/OjjuasGupta/KeepActive/issues
+- Support and source: https://github.com/OjjuasGupta/KeepActive
+- Full text version of this site: https://ojjuasgupta.github.io/KeepActive/llms-full.txt
+
+## Guides
+
+- [How to keep Microsoft Teams active in Chrome](https://ojjuasgupta.github.io/KeepActive/keep-teams-active/): why Teams shows Away after about 5 minutes (per Microsoft Support), what you can control, and how KeepActive works on Teams for the web.
+- [How to keep your screen awake in Chrome](https://ojjuasgupta.github.io/KeepActive/keep-screen-awake-chrome/): system timeouts versus a Chrome extension, and the display and system levels of Chrome's power API.
+- [A mouse jiggler alternative for Chrome and Teams](https://ojjuasgupta.github.io/KeepActive/mouse-jiggler-alternative/): how a browser extension differs from hardware and desktop jigglers, and what it can't do.
 
 ## Facts
 
-- Price: free. Requires Chrome 116 or newer.
-- Keeps the display awake via Chrome's power API; does not override OS lock, Intune, Group Policy, MDM or EDR.
+- Price: free. Requires Chrome 116 or newer. Current version: 1.1.2.
+- Keeps the display awake via Chrome's power API at the display level; does not override OS lock, Intune, Group Policy, MDM or EDR.
 - Teams on the web only (teams.microsoft.com, teams.cloud.microsoft); not the Teams desktop app.
 - Does not guarantee a Teams presence status; Microsoft controls presence.
+- Teams activity: small randomized pointer moves, Shift taps and focus pings every 60 to 150 seconds by default, plus an optional click on the empty page background.
 - Features: work schedules (including overnight shifts), Smart Pause when you use the keyboard or mouse, Alt+Shift+S toggle, session safety limit.
 - Never reads messages, types text, or clicks buttons, links or inputs.
+- Permissions: power, idle, alarms, storage, and access to the two Teams sites.
+- Privacy: no account, analytics, ads, remote code or third-party requests; settings stay in chrome.storage.local.
 - Listing available in 15 languages: en, de, es, fr, it, pt_BR, nl, pl, ja, ko, zh_CN, ru, hi, id, tr.
+- Developer: Ojjuas Gupta.
 - Not affiliated with Microsoft. Unrelated to the KeepActive (Kickidler) employee-monitoring software.

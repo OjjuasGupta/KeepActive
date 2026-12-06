@@ -4,7 +4,7 @@
   "description": "Landing page source. Builds docs/assets/app.js for GitHub Pages.",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile=../docs/assets/app.js"
+    "build": "esbuild app=src/main.js stage-worker=src/stage-worker.js --bundle --splitting --minify --format=esm --target=es2020 --legal-comments=eof --entry-names=[name] --chunk-names=chunk-[hash] --outdir=../docs/assets"
   },
   "dependencies": {
     "three": "0.187.0"

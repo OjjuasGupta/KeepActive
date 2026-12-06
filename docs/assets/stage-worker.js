@@ -1,0 +1,1 @@
+import{a}from"./chunk-DT2FUGVO.js";var e=null;self.onmessage=s=>{let t=s.data;if(t.type==="input"){e=t.input;return}if(t.type==="init"){if(e=t.input,typeof requestAnimationFrame!="function"){postMessage({type:"fallback"});return}try{a(t.canvas,()=>e,()=>postMessage({type:"fallback"}))}catch{postMessage({type:"fallback"})}}};

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="google-site-verification" content="4XuYTY-Zzm9HO7Vc1IL8GdoPYJF9D_ClwXtgjaL6v74">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'sha256-FVqbpS6l1ugtvHF9Qehqr9JDGZUazkr1/Mnd07zvrnY='; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'sha256-FVqbpS6l1ugtvHF9Qehqr9JDGZUazkr1/Mnd07zvrnY='; script-src 'self' https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; child-src 'self' blob:; base-uri 'none'; form-action 'none'">
   <title>KeepActive Chrome Extension | Keep Screen Awake &amp; Teams Active</title>
   <meta name="description" content="Free Chrome extension that keeps your screen awake and Microsoft Teams on the web active, with work schedules and Smart Pause. No account or telemetry.">
   <meta name="theme-color" content="#F4ECE0">
@@ -403,6 +403,7 @@ details p { margin: 0 0 28px; max-width: 680px; color: var(--ink-2); }
 .guide-card h3 { margin: 0; }
 .guide-card p { margin: 0; color: var(--ink-2); font-size: 16px; }
 .guide-card .link-arrow { margin-top: auto; }</style><!--/inline-css-->
+  <script src="assets/analytics.js" defer></script>
   <script type="module" src="assets/app.js"></script>
 </head>
 <body>

@@ -1,0 +1,59 @@
+name: Build Chrome Web Store package
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build-test-release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test storage logic
+        run: node tools/test-storage.js
+
+      - name: Test native helper
+        run: python tools/test-native.py
+
+      - name: Build and validate packages
+        shell: pwsh
+        run: ./tools/build.ps1
+
+      - name: Read version
+        id: ver
+        shell: bash
+        run: echo "v=$(node -p "require('./manifest.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: keepactive-store-${{ steps.ver.outputs.v }}
+          path: dist/keepactive-store-${{ steps.ver.outputs.v }}.zip
+
+      - name: Publish release with direct download
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${{ steps.ver.outputs.v }}"
+          ASSET="dist/keepactive-store-$V.zip"
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" "$ASSET" --clobber
+          else
+            gh release create "v$V" "$ASSET" --target "$GITHUB_SHA" \
+              --title "KeepActive v$V" \
+              --notes "Validated Chrome Web Store package. Upload keepactive-store-$V.zip in the Chrome Web Store Developer Dashboard."
+          fi

@@ -219,9 +219,12 @@ The extension makes no network requests. Preferences and diagnostics stay in
 no network connections, and can be removed with the uninstall command in
 `native/install.ps1` or `native/install.sh`.
 
-The bundled policy is `privacy.html`. A public URL is still required for the
-Chrome Web Store listing; host that file on a public HTTPS page before
-submitting.
+The bundled extension policy is `privacy.html`. The
+[public privacy policy](https://ojjuasgupta.github.io/KeepActive/privacy.html)
+also covers website analytics. The website measures page views and clicks
+through to the KeepActive listing. Chrome Web Store listing metrics are
+managed separately under **Store listing → Additional metrics** in the
+[Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole).
 
 ## License
 

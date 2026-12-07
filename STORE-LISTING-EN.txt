@@ -1,0 +1,45 @@
+TITLE (maximum 75 characters)
+KeepActive: Keep Teams Active & Screen Awake
+
+SUMMARY (maximum 132 characters)
+Keep Teams active on the web and your screen awake. Add work schedules and Smart Pause. Free, private, and no account needed.
+
+DESCRIPTION
+Keep Teams active on the web and keep your screen awake during presentations, dashboards, downloads and other passive work. KeepActive is a free, privacy-first Chrome extension with work schedules and Smart Pause. It runs locally, needs no account and collects no data.
+
+WHY USE KEEPACTIVE
+
+• Keep Microsoft Teams on the web active during legitimate passive work.
+• Stop your screen from sleeping during presentations and monitoring.
+• Keep long downloads, uploads, renders and reading sessions visible.
+• Run only on selected workdays and hours, including overnight shifts.
+• Pause automatically when you return to your keyboard or mouse.
+
+HOW IT WORKS
+
+• Keep screen awake: asks Chrome to keep the display on while KeepActive is enabled and Chrome is running.
+• Teams web activity: sends small randomized pointer moves, Shift taps and focus pings every 60–150 seconds by default. An optional neutral click targets only empty page background.
+• Smart Pause: real keyboard, mouse, wheel or touch input pauses activity immediately, then activity resumes after your chosen idle delay.
+• Local controls: one-click toolbar switch, Alt+Shift+S shortcut, session safety limit and on-device diagnostics.
+
+HOW TO SET UP
+
+1. Install KeepActive and pin it to the Chrome toolbar.
+2. Open Microsoft Teams in Chrome at teams.microsoft.com or teams.cloud.microsoft.
+3. Switch on KeepActive. Keep the Teams tab open; a normal, ungrouped tab works best.
+4. Optional: open the Control Deck to set your schedule, Smart Pause delay, activity interval and safety limit.
+
+PRIVACY BY DESIGN
+
+• No account, analytics, ads, telemetry, tracking or remote code.
+• Settings and diagnostics stay in your Chrome profile.
+• Site access is limited to teams.microsoft.com and teams.cloud.microsoft.
+• KeepActive never reads messages, types text or clicks buttons, links or inputs.
+
+IMPORTANT LIMITS
+
+KeepActive works with Microsoft Teams on the web, not the Teams desktop app. Microsoft controls presence, so no status is guaranteed. KeepActive does not bypass screen lock, Intune, Group Policy, MDM, EDR or other organization policies. Use it only where allowed by your organization's acceptable-use rules and Microsoft's terms.
+
+Requires Chrome 116 or newer.
+
+Microsoft and Microsoft Teams are trademarks of Microsoft Corporation. KeepActive is not affiliated with or endorsed by Microsoft.

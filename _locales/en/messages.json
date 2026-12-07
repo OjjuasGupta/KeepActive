@@ -1,10 +1,10 @@
 {
   "extName": {
-    "message": "KeepActive: Keep Active on Teams & Keep Screen Awake",
+    "message": "KeepActive: Keep Teams Active & Screen Awake",
     "description": "Store and toolbar name. Keep the KeepActive brand."
   },
   "extDescription": {
-    "message": "Keep your screen awake for presentations and downloads. Schedule keep-awake and optional Teams web activity. No account needed.",
+    "message": "Keep Teams active on the web and your screen awake. Add work schedules and Smart Pause. Free, private, and no account needed.",
     "description": "Store summary, max 132 characters."
   },
   "cmdToggle": {

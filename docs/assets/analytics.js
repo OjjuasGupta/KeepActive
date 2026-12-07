@@ -12,7 +12,9 @@
   'use strict';
 
   var CONTAINER_ID = 'GTM-TK5XNZHH';
-  var STORE_HOST = 'chromewebstore.google.com';
+  var MEASUREMENT_ID = 'G-811ECF9EG3';
+  var STORE_ORIGIN = 'https://chromewebstore.google.com';
+  var LISTING_PATH = /^\/detail\/(?:[^/]+\/)?akcdhlnelghhjpcmnabolcdggbebnlka\/?$/;
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -33,10 +35,11 @@
   document.addEventListener('click', function (event) {
     var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
     if (!link) return;
-    var href = link.getAttribute('href') || '';
-    if (href.indexOf(STORE_HOST) === -1) return;
+    var url = new URL(link.href, document.baseURI);
+    if (url.origin !== STORE_ORIGIN || !LISTING_PATH.test(url.pathname)) return;
     gtag('event', 'install_click', {
-      link_url: href,
+      send_to: MEASUREMENT_ID,
+      link_url: url.origin + url.pathname,
       link_text: (link.textContent || '').trim().slice(0, 80),
       page_path: location.pathname
     });

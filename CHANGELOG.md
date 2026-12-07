@@ -2,6 +2,21 @@
 
 All notable changes to KeepActive are recorded here. Versions match `manifest.json`.
 
+## 1.1.2 — 2026-12-07
+
+### Changed
+- English store name is now "KeepActive: Keep Teams Active & Screen Awake" (44 characters) so the two highest-intent searches, "keep Teams active" and "screen awake", appear early in the title.
+- English store summary rewritten around the same two intents and kept within the 132-character limit.
+- Visible version strings in the popup, Control Deck footer and setup guide now read v1.1.2.
+- README package references and the CDP smoke test expectations updated to 1.1.2.
+
+### Added
+- `STORE-LISTING-EN.txt`: paste-ready Chrome Web Store title, summary and detailed description.
+- `SEO-RANKING-PLAN.md`: 30-day measurement plan, publication checklist and content priorities.
+- `robots.txt` and `docs/robots.txt` pointing crawlers at the GitHub Pages sitemap.
+
+No functional code changes. Extension behaviour, permissions and host access are identical to 1.1.1.
+
 ## 1.1.1 — 2026-11-11
 
 ### Changed
